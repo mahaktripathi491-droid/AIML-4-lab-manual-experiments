@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form (Pure HTML5)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f7f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+    .form-container {
+      background: #ffffff;
+      padding: 25px 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      width: 100%;
+      max-width: 420px;
+    }
+    h2 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 20px;
+    }
+    .form-group {
+      margin-bottom: 15px;
+    }
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 5px;
+      color: #444;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      box-sizing: border-box;
+      font-size: 14px;
+    }
+    /* Visual feedback using pure CSS pseudo-classes */
+    input:user-valid {
+      border-color: #28a745;
+    }
+    input:user-invalid {
+      border-color: #dc3545;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Student Registration Form</h2>
+
+    <form action="submit.html" method="post">
+      
+      <div class="form-group">
+        <label for="fullname">Full Name</label>
+        <input 
+          type="text" 
+          id="fullname" 
+          name="fullname" 
+          placeholder="Enter your full name" 
+          required>
+      </div>
+
+      <div class="form-group">
+        <label for="rollno">Student Roll Number</label>
+        <input 
+          type="text" 
+          id="rollno" 
+          name="rollno" 
+          placeholder="e.g., CS2026001" 
+          required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <!-- Strict pure HTML5 email validation using type="email" + pattern -->
+        <input 
+          type="email" 
+          id="email" 
+          name="email" 
+          placeholder="student@college.edu" 
+          pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+          title="Please enter a valid email address (e.g., name@domain.com)"
+          required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Mobile Number</label>
+        <input 
+          type="tel" 
+          id="phone" 
+          name="phone" 
+          placeholder="Enter 10-digit mobile number" 
+          pattern="[0-9]{10}" 
+          title="Please enter a valid 10-digit mobile number"
+          required>
+      </div>
+
+      <div class="form-group">
+        <label for="course">Select Course</label>
+        <select id="course" name="course" required>
+          <option value="">-- Choose a Course --</option>
+          <option value="btech">B.Tech Computer Science</option>
+          <option value="bca">BCA</option>
+          <option value="bsc">B.Sc Information Technology</option>
+          <option value="mca">MCA</option>
+        </select>
+      </div>
+
+      <button type="submit">Register Student</button>
+    </form>
+  </div>
+
+</body>
+</html>
+<!--Mahak Tripathi 2026B15310179-->
